@@ -1,0 +1,13 @@
+.tournaments-page {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.tournaments-container {
+  width: 900px;
+  background: #fbf9f9;
+  padding: 20px;
+  border-radius: 10px;
+  
+}
